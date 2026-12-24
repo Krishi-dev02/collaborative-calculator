@@ -29,3 +29,7 @@ python -m pytest test_app.py
 ## Author
 
 [Krishi](https://github.com/Krishi-dev02).
+
+## Educational use
+
+A beginner-friendly Python project for learning functions, testing, and collaborating through Git and GitHub.
